@@ -1,0 +1,12 @@
+import cv2
+cap = cv2.VideoCapture(0, cv2.CAP_DSHOW)
+while True:
+    ret, frame = cap.read()
+    if not ret:
+        print("No picture")
+        break
+    cv2.imshow("My Camera", frame)
+    if cv2.waitKey(1) == ord('q'):
+        break
+cap.release()
+cv2.destroyAllWindows()
