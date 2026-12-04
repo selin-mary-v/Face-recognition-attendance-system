@@ -1,16 +1,16 @@
 # Face Recognition Attendance System 🎓
 
-Camera paatha podhum, attendance automatic-a varum!
+Automatic attendance system using Face Recognition. Just look at the camera, attendance will be marked!
 
-## Enna pannum?
-- Face-a paathu yaarunu kandupudikkum
-- Automatic-a attendance mark pannum
-- attendance.csv la save pannum
+## What does it do?
+- Detects face and identifies the person
+- Marks attendance automatically
+- Saves attendance in attendance.csv
 
-## Epdi Run Panna?
-1. collect_face.py - Face collect panna
-2. train.py - Train panna
-3. recognize.py - Attendance edukka
+## How to Run?
+1. collect_face.py - To collect face data
+2. train.py - To train the model
+3. recognize.py - To take attendance
 
-## Use Pannadhu
+## Technologies Used
 Python, OpenCV
